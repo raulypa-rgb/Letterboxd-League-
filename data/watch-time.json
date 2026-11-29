@@ -1,43 +1,58 @@
 {
-  "updated": "2026-11-28T18:13:44.806Z",
+  "updated": "2026-11-29T12:44:50.699Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-11-28T18:13:37.765Z"
+      "lastFetched": "2026-11-29T12:44:43.781Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-11-28T18:13:38.674Z"
+      "lastFetched": "2026-11-29T12:44:44.671Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-11-28T18:13:39.584Z"
+      "lastFetched": "2026-11-29T12:44:45.553Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-11-28T18:13:40.495Z"
+      "lastFetched": "2026-11-29T12:44:46.433Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-11-28T18:13:41.416Z"
+      "lastFetched": "2026-11-29T12:44:47.339Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-11-28T18:13:42.384Z"
+      "lastFetched": "2026-11-29T12:44:48.296Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-11-28T18:13:43.516Z"
+      "lastFetched": "2026-11-29T12:44:49.432Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1607930716",
+      "user": "kylie_sak",
+      "date": "2026-11-28",
+      "title": "Clashing Through the Snow",
+      "year": 2026,
+      "slug": "clashing-through-the-snow",
+      "tmdb": "1611767",
+      "rewatch": false,
+      "rating": 2.5,
+      "link": "https://letterboxd.com/kylie_sak/film/clashing-through-the-snow/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/8/1/7/5/5/1481755-clashing-through-the-snow-0-600-0-900-crop.jpg?v=11a8192596",
+      "logged": "2026-11-29T09:11:06.000Z",
+      "runtime": 110
+    },
     {
       "id": "letterboxd-review-1606648221",
       "user": "raulypa",
@@ -52,6 +67,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/9/4/51994-heat-0-600-0-900-crop.jpg?v=54dce97dc6",
       "logged": "2026-11-28T17:50:16.000Z",
       "runtime": 170
+    },
+    {
+      "id": "letterboxd-review-1607714514",
+      "user": "raulypa",
+      "date": "2026-11-28",
+      "title": "Thank You for Smoking",
+      "year": 2005,
+      "slug": "thank-you-for-smoking",
+      "tmdb": "9388",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/raulypa/film/thank-you-for-smoking/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/qh/tu/w1/wm/v8PKsbAGIvAhKbbRUjdQ3jgFD2S-0-600-0-900-crop.jpg?v=f196e341fa",
+      "logged": "2026-11-29T05:14:45.000Z",
+      "runtime": 92
     },
     {
       "id": "letterboxd-review-1606439782",
