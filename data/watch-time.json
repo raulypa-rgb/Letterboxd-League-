@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-03T16:10:11.030Z",
+  "updated": "2026-12-05T07:30:20.388Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-03T16:10:03.088Z"
+      "lastFetched": "2026-12-05T07:30:13.471Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-03T16:10:03.957Z"
+      "lastFetched": "2026-12-05T07:30:14.377Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-03T16:10:04.817Z"
+      "lastFetched": "2026-12-05T07:30:15.276Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-03T16:10:05.702Z"
+      "lastFetched": "2026-12-05T07:30:16.178Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-03T16:10:06.580Z"
+      "lastFetched": "2026-12-05T07:30:17.098Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-03T16:10:07.503Z"
+      "lastFetched": "2026-12-05T07:30:18.032Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-03T16:10:08.748Z"
+      "lastFetched": "2026-12-05T07:30:19.103Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1615962536",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-04",
+      "title": "The Departed",
+      "year": 2006,
+      "slug": "the-departed",
+      "tmdb": "1422",
+      "rewatch": true,
+      "rating": 4,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/the-departed/1/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/jr/th/pu/pb/laefkgrfa3oKwvBtWTBtf2suiI4-0-600-0-900-crop.jpg?v=f5d8231026",
+      "logged": "2026-12-05T03:44:53.000Z",
+      "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1616099604",
+      "user": "raulypa",
+      "date": "2026-12-04",
+      "title": "Focker In-Law",
+      "year": 2026,
+      "slug": "focker-in-law",
+      "tmdb": "1400336",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/raulypa/film/focker-in-law/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74",
+      "logged": "2026-12-05T05:56:49.000Z",
+      "runtime": 105
+    },
     {
       "id": "letterboxd-review-1613465679",
       "user": "mr_n00dl3s",
