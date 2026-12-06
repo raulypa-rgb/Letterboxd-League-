@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-06T03:30:01.972Z",
+  "updated": "2026-12-06T20:44:27.957Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-06T03:29:55.088Z"
+      "lastFetched": "2026-12-06T20:44:20.757Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-06T03:29:55.973Z"
+      "lastFetched": "2026-12-06T20:44:21.656Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-06T03:29:56.853Z"
+      "lastFetched": "2026-12-06T20:44:22.572Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-06T03:29:57.738Z"
+      "lastFetched": "2026-12-06T20:44:23.475Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-06T03:29:58.636Z"
+      "lastFetched": "2026-12-06T20:44:24.379Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-06T03:29:59.560Z"
+      "lastFetched": "2026-12-06T20:44:25.311Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-06T03:30:00.652Z"
+      "lastFetched": "2026-12-06T20:44:26.402Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1618521161",
+      "user": "tupapi_",
+      "date": "2026-12-06",
+      "title": "Ocean's Eleven",
+      "year": 2001,
+      "slug": "oceans-eleven-2001",
+      "tmdb": "161",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/tupapi_/film/oceans-eleven-2001/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/9/0/51890-oceans-eleven-2001-0-600-0-900-crop.jpg?v=9986b9227a",
+      "logged": "2026-12-06T19:36:45.000Z",
+      "runtime": 116
+    },
     {
       "id": "letterboxd-review-1617318405",
       "user": "scottsak",
