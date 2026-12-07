@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-06T20:44:27.957Z",
+  "updated": "2026-12-07T02:04:40.011Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-06T20:44:20.757Z"
+      "lastFetched": "2026-12-07T02:04:33.334Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-06T20:44:21.656Z"
+      "lastFetched": "2026-12-07T02:04:34.278Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-06T20:44:22.572Z"
+      "lastFetched": "2026-12-07T02:04:35.208Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-06T20:44:23.475Z"
+      "lastFetched": "2026-12-07T02:04:36.139Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-06T20:44:24.379Z"
+      "lastFetched": "2026-12-07T02:04:37.075Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-06T20:44:25.311Z"
+      "lastFetched": "2026-12-07T02:04:38.042Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-06T20:44:26.402Z"
+      "lastFetched": "2026-12-07T02:04:39.202Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1619124165",
+      "user": "da_rayray",
+      "date": "2026-12-06",
+      "title": "The Odyssey",
+      "year": 2026,
+      "slug": "the-odyssey-2026",
+      "tmdb": "1368337",
+      "rewatch": true,
+      "rating": 5,
+      "link": "https://letterboxd.com/da_rayray/film/the-odyssey-2026/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/5/3/9/4/1255394-the-odyssey-2026-0-600-0-900-crop.jpg?v=1eed046d0c",
+      "logged": "2026-12-07T01:23:38.000Z",
+      "runtime": 173
+    },
     {
       "id": "letterboxd-review-1618521161",
       "user": "tupapi_",
