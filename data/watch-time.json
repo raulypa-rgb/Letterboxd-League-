@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-07T11:20:44.301Z",
+  "updated": "2026-12-08T00:35:45.708Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-07T11:20:37.541Z"
+      "lastFetched": "2026-12-08T00:35:38.819Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-07T11:20:38.405Z"
+      "lastFetched": "2026-12-08T00:35:39.706Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-07T11:20:39.280Z"
+      "lastFetched": "2026-12-08T00:35:40.587Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-07T11:20:40.147Z"
+      "lastFetched": "2026-12-08T00:35:41.466Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-07T11:20:41.031Z"
+      "lastFetched": "2026-12-08T00:35:42.375Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-07T11:20:41.939Z"
+      "lastFetched": "2026-12-08T00:35:43.296Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-07T11:20:43.041Z"
+      "lastFetched": "2026-12-08T00:35:44.396Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1620136296",
+      "user": "kylie_sak",
+      "date": "2026-12-07",
+      "title": "Agatha All Along",
+      "year": 2024,
+      "slug": "agatha-all-along-2024",
+      "tmdb": null,
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/kylie_sak/film/agatha-all-along-2024/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/4/1/3/1/2/1241312-agatha-all-along-2024-0-600-0-900-crop.jpg?v=ff490338fa",
+      "logged": "2026-12-07T19:20:43.000Z",
+      "runtime": 379
+    },
     {
       "id": "letterboxd-review-1619124165",
       "user": "da_rayray",
@@ -69,21 +84,6 @@
       "runtime": 116
     },
     {
-      "id": "letterboxd-watch-1619620329",
-      "user": "tupapi_",
-      "date": "2026-12-06",
-      "title": "The Hunger Games: Catching Fire",
-      "year": 2013,
-      "slug": "the-hunger-games-catching-fire",
-      "tmdb": "101299",
-      "rewatch": true,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/tupapi_/film/the-hunger-games-catching-fire/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/0a/6m/bl/rt/esWEsDI83IYqUBGSN69hb4A1Vfu-0-600-0-900-crop.jpg?v=a9ecd05d8f",
-      "logged": "2026-12-07T09:50:00.000Z",
-      "runtime": 146
-    },
-    {
       "id": "letterboxd-review-1619531548",
       "user": "tupapi_",
       "date": "2026-12-06",
@@ -97,6 +97,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/8/8/51888-oceans-twelve-0-600-0-900-crop.jpg?v=a5ca680cfd",
       "logged": "2026-12-07T07:22:32.000Z",
       "runtime": 125
+    },
+    {
+      "id": "letterboxd-review-1619620329",
+      "user": "tupapi_",
+      "date": "2026-12-06",
+      "title": "The Hunger Games: Catching Fire",
+      "year": 2013,
+      "slug": "the-hunger-games-catching-fire",
+      "tmdb": "101299",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/tupapi_/film/the-hunger-games-catching-fire/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/0a/6m/bl/rt/esWEsDI83IYqUBGSN69hb4A1Vfu-0-600-0-900-crop.jpg?v=a9ecd05d8f",
+      "logged": "2026-12-07T21:04:22.000Z",
+      "runtime": 146
     },
     {
       "id": "letterboxd-review-1617318405",
