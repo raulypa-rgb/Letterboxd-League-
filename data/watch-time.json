@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-09T06:49:53.116Z",
+  "updated": "2026-12-10T09:59:13.801Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-09T06:49:45.991Z"
+      "lastFetched": "2026-12-10T09:59:06.764Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-09T06:49:46.906Z"
+      "lastFetched": "2026-12-10T09:59:07.661Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-09T06:49:47.828Z"
+      "lastFetched": "2026-12-10T09:59:08.556Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-09T06:49:48.734Z"
+      "lastFetched": "2026-12-10T09:59:09.455Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-09T06:49:49.654Z"
+      "lastFetched": "2026-12-10T09:59:10.366Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-09T06:49:50.613Z"
+      "lastFetched": "2026-12-10T09:59:11.310Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-09T06:49:51.707Z"
+      "lastFetched": "2026-12-10T09:59:12.434Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1623767433",
+      "user": "tupapi_",
+      "date": "2026-12-09",
+      "title": "Ocean's Thirteen",
+      "year": 2007,
+      "slug": "oceans-thirteen",
+      "tmdb": "298",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/tupapi_/film/oceans-thirteen/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/7/6/1/51761-ocean-s-thirteen-0-600-0-900-crop.jpg?v=ada66df834",
+      "logged": "2026-12-10T06:28:53.000Z",
+      "runtime": 122
+    },
     {
       "id": "letterboxd-review-1622218451",
       "user": "mr_n00dl3s",
