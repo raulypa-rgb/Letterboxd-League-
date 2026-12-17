@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-17T06:14:46.179Z",
+  "updated": "2026-12-17T13:04:52.797Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-17T06:14:39.288Z"
+      "lastFetched": "2026-12-17T13:04:46.356Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-17T06:14:40.180Z"
+      "lastFetched": "2026-12-17T13:04:47.257Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-17T06:14:41.066Z"
+      "lastFetched": "2026-12-17T13:04:48.142Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-17T06:14:41.992Z"
+      "lastFetched": "2026-12-17T13:04:49.027Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-17T06:14:42.893Z"
+      "lastFetched": "2026-12-17T13:04:50.025Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-17T06:14:43.851Z"
+      "lastFetched": "2026-12-17T13:04:50.998Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-17T06:14:44.810Z"
+      "lastFetched": "2026-12-17T13:04:51.989Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1635003710",
+      "user": "da_rayray",
+      "date": "2026-12-16",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "slug": "dune-part-two",
+      "tmdb": "693134",
+      "rewatch": false,
+      "rating": 5,
+      "link": "https://letterboxd.com/da_rayray/film/dune-part-two/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
+      "logged": "2026-12-17T08:56:05.000Z",
+      "runtime": 167
+    },
     {
       "id": "letterboxd-review-1634823872",
       "user": "mr_n00dl3s",
@@ -996,21 +1011,6 @@
       "link": "https://letterboxd.com/da_rayray/film/clayface/1/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
       "logged": "2026-10-27T02:43:40.000Z",
-      "runtime": 109
-    },
-    {
-      "id": "letterboxd-review-1551740947",
-      "user": "da_rayray",
-      "date": "2026-10-23",
-      "title": "Clayface",
-      "year": 2026,
-      "slug": "clayface",
-      "tmdb": "1400940",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/da_rayray/film/clayface/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
-      "logged": "2026-10-24T05:43:37.000Z",
       "runtime": 109
     },
     {
