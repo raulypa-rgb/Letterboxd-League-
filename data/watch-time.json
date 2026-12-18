@@ -1,43 +1,73 @@
 {
-  "updated": "2026-12-17T13:04:52.797Z",
+  "updated": "2026-12-18T06:57:33.825Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-17T13:04:46.356Z"
+      "lastFetched": "2026-12-18T06:57:27.538Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-17T13:04:47.257Z"
+      "lastFetched": "2026-12-18T06:57:28.463Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-17T13:04:48.142Z"
+      "lastFetched": "2026-12-18T06:57:29.343Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-17T13:04:49.027Z"
+      "lastFetched": "2026-12-18T06:57:30.225Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-17T13:04:50.025Z"
+      "lastFetched": "2026-12-18T06:57:31.112Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-17T13:04:50.998Z"
+      "lastFetched": "2026-12-18T06:57:32.058Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-17T13:04:51.989Z"
+      "lastFetched": "2026-12-18T06:57:33.018Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1636675825",
+      "user": "da_rayray",
+      "date": "2026-12-17",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/da_rayray/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-18T05:21:14.000Z",
+      "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1636747928",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-17",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "slug": "dune-part-two",
+      "tmdb": "693134",
+      "rewatch": true,
+      "rating": 5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/dune-part-two/3/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
+      "logged": "2026-12-18T06:17:05.000Z",
+      "runtime": 167
+    },
     {
       "id": "letterboxd-review-1635003710",
       "user": "da_rayray",
@@ -849,21 +879,6 @@
       "runtime": 142
     },
     {
-      "id": "letterboxd-review-1603491955",
-      "user": "mr_n00dl3s",
-      "date": "2026-11-25",
-      "title": "Some Like It Hot",
-      "year": 1959,
-      "slug": "some-like-it-hot",
-      "tmdb": "239",
-      "rewatch": false,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/mr_n00dl3s/film/some-like-it-hot/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/7/51817-some-like-it-hot-0-600-0-900-crop.jpg?v=fc0b1b87eb",
-      "logged": "2026-11-26T12:11:10.000Z",
-      "runtime": 123
-    },
-    {
       "id": "letterboxd-review-1597423617",
       "user": "tupapi_",
       "date": "2026-11-21",
@@ -997,21 +1012,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
       "logged": "2026-10-28T04:54:56.000Z",
       "runtime": 132
-    },
-    {
-      "id": "letterboxd-review-1556577027",
-      "user": "da_rayray",
-      "date": "2026-10-26",
-      "title": "Clayface",
-      "year": 2026,
-      "slug": "clayface",
-      "tmdb": "1400940",
-      "rewatch": true,
-      "rating": 4,
-      "link": "https://letterboxd.com/da_rayray/film/clayface/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/6/3/6/1284636-clayface-0-600-0-900-crop.jpg?v=eb305849d5",
-      "logged": "2026-10-27T02:43:40.000Z",
-      "runtime": 109
     },
     {
       "id": "letterboxd-review-1551705376",
