@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-18T06:57:33.825Z",
+  "updated": "2026-12-18T13:33:58.936Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-18T06:57:27.538Z"
+      "lastFetched": "2026-12-18T13:33:52.325Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-18T06:57:28.463Z"
+      "lastFetched": "2026-12-18T13:33:53.193Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-18T06:57:29.343Z"
+      "lastFetched": "2026-12-18T13:33:54.053Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-18T06:57:30.225Z"
+      "lastFetched": "2026-12-18T13:33:54.918Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-18T06:57:31.112Z"
+      "lastFetched": "2026-12-18T13:33:55.794Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-18T06:57:32.058Z"
+      "lastFetched": "2026-12-18T13:33:56.706Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-18T06:57:33.018Z"
+      "lastFetched": "2026-12-18T13:33:57.661Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1637061390",
+      "user": "kylie_sak",
+      "date": "2026-12-18",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/kylie_sak/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-18T12:08:25.000Z",
+      "runtime": 152
+    },
     {
       "id": "letterboxd-review-1636675825",
       "user": "da_rayray",
@@ -67,6 +82,51 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
       "logged": "2026-12-18T06:17:05.000Z",
       "runtime": 167
+    },
+    {
+      "id": "letterboxd-review-1636862469",
+      "user": "raulypa",
+      "date": "2026-12-17",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/raulypa/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-18T08:10:02.000Z",
+      "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1636819084",
+      "user": "scottsak",
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/scottsak/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-18T07:22:58.000Z",
+      "runtime": 152
+    },
+    {
+      "id": "letterboxd-review-1636901674",
+      "user": "skinklevro",
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": false,
+      "rating": 2,
+      "link": "https://letterboxd.com/skinklevro/film/avengers-doomsday/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-18T08:59:17.000Z",
+      "runtime": 152
     },
     {
       "id": "letterboxd-review-1635003710",
@@ -624,21 +684,6 @@
       "runtime": 108
     },
     {
-      "id": "letterboxd-review-1611043295",
-      "user": "kylie_sak",
-      "date": "2026-11-30",
-      "title": "X2",
-      "year": 2003,
-      "slug": "x2",
-      "tmdb": "36658",
-      "rewatch": false,
-      "rating": 3,
-      "link": "https://letterboxd.com/kylie_sak/film/x2/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/lt/cd/xz/vb/xmen2-poster-0-600-0-900-crop.jpg?v=141895ae80",
-      "logged": "2026-12-01T09:54:31.000Z",
-      "runtime": 133
-    },
-    {
       "id": "letterboxd-review-1610958584",
       "user": "scottsak",
       "date": "2026-11-30",
@@ -819,21 +864,6 @@
       "runtime": 105
     },
     {
-      "id": "letterboxd-review-1605725534",
-      "user": "raulypa",
-      "date": "2026-11-27",
-      "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-      "year": 2023,
-      "slug": "the-hunger-games-the-ballad-of-songbirds-snakes",
-      "tmdb": "695721",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/raulypa/film/the-hunger-games-the-ballad-of-songbirds-snakes/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/9/5/1/0/619510-the-hunger-games-the-ballad-of-songbirds-snakes-0-600-0-900-crop.jpg?v=180f24b89f",
-      "logged": "2026-11-28T01:49:17.000Z",
-      "runtime": 157
-    },
-    {
       "id": "letterboxd-review-1605967606",
       "user": "raulypa",
       "date": "2026-11-27",
@@ -847,21 +877,6 @@
       "poster": "https://a.ltrbxd.com/resized/sm/upload/0a/6m/bl/rt/esWEsDI83IYqUBGSN69hb4A1Vfu-0-600-0-900-crop.jpg?v=a9ecd05d8f",
       "logged": "2026-11-28T04:55:28.000Z",
       "runtime": 146
-    },
-    {
-      "id": "letterboxd-review-1606152652",
-      "user": "scottsak",
-      "date": "2026-11-27",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "slug": "the-hunger-games-sunrise-on-the-reaping",
-      "tmdb": "1300968",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/scottsak/film/the-hunger-games-sunrise-on-the-reaping/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
-      "logged": "2026-11-28T08:17:28.000Z",
-      "runtime": 159
     },
     {
       "id": "letterboxd-review-1604606179",
@@ -1072,21 +1087,6 @@
       "poster": "https://a.ltrbxd.com/resized/sm/upload/dw/l7/qy/bb/WgWLwk55YaXFZdlMnPJTKlxGcz-0-600-0-900-crop.jpg?v=60ddf4aa47",
       "logged": "2026-10-11T05:28:30.000Z",
       "runtime": 138
-    },
-    {
-      "id": "letterboxd-review-1530488220",
-      "user": "skinklevro",
-      "date": "2026-10-09",
-      "title": "The Death of Superman",
-      "year": 2018,
-      "slug": "the-death-of-superman",
-      "tmdb": "487670",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/skinklevro/film/the-death-of-superman/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/8/3/4/7/418347-the-death-of-superman-0-600-0-900-crop.jpg?v=151217ba4a",
-      "logged": "2026-10-09T21:51:45.000Z",
-      "runtime": 81
     },
     {
       "id": "letterboxd-review-1401498791",
