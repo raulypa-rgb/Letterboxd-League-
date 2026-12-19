@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-19T16:10:52.847Z",
+  "updated": "2026-12-19T19:47:32.697Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-19T16:10:46.523Z"
+      "lastFetched": "2026-12-19T19:47:26.429Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-19T16:10:47.406Z"
+      "lastFetched": "2026-12-19T19:47:27.303Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-19T16:10:48.294Z"
+      "lastFetched": "2026-12-19T19:47:28.183Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-19T16:10:49.191Z"
+      "lastFetched": "2026-12-19T19:47:29.051Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-19T16:10:50.104Z"
+      "lastFetched": "2026-12-19T19:47:29.937Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-19T16:10:51.046Z"
+      "lastFetched": "2026-12-19T19:47:30.904Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-19T16:10:52.041Z"
+      "lastFetched": "2026-12-19T19:47:31.891Z"
     }
   ],
   "entries": [
@@ -54,6 +54,21 @@
       "runtime": 152
     },
     {
+      "id": "letterboxd-review-1639706488",
+      "user": "raulypa",
+      "date": "2026-12-19",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/raulypa/film/dune-part-three/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-19T18:33:28.000Z",
+      "runtime": 151
+    },
+    {
       "id": "letterboxd-review-1639440073",
       "user": "skinklevro",
       "date": "2026-12-19",
@@ -66,6 +81,21 @@
       "link": "https://letterboxd.com/skinklevro/film/dune-part-three/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
       "logged": "2026-12-19T16:00:34.000Z",
+      "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1639841897",
+      "user": "tupapi_",
+      "date": "2026-12-19",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/tupapi_/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-19T19:41:03.000Z",
       "runtime": 151
     },
     {
@@ -864,21 +894,6 @@
       "runtime": 136
     },
     {
-      "id": "letterboxd-review-1606648221",
-      "user": "raulypa",
-      "date": "2026-11-28",
-      "title": "Heat",
-      "year": 1995,
-      "slug": "heat-1995",
-      "tmdb": "949",
-      "rewatch": true,
-      "rating": 5,
-      "link": "https://letterboxd.com/raulypa/film/heat-1995/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/9/4/51994-heat-0-600-0-900-crop.jpg?v=54dce97dc6",
-      "logged": "2026-11-28T17:50:16.000Z",
-      "runtime": 170
-    },
-    {
       "id": "letterboxd-review-1607714514",
       "user": "raulypa",
       "date": "2026-11-28",
@@ -967,21 +982,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/0/8/2/51082-rocky-iv-0-600-0-900-crop.jpg?v=ffedb5ed03",
       "logged": "2026-11-18T20:50:51.000Z",
       "runtime": 91
-    },
-    {
-      "id": "letterboxd-review-1587499966",
-      "user": "tupapi_",
-      "date": "2026-11-14",
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "slug": "dune-part-two",
-      "tmdb": "693134",
-      "rewatch": true,
-      "rating": 5,
-      "link": "https://letterboxd.com/tupapi_/film/dune-part-two/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
-      "logged": "2026-11-15T05:38:13.000Z",
-      "runtime": 167
     },
     {
       "id": "letterboxd-review-1584452291",
