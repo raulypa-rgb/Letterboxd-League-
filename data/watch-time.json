@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-19T11:55:26.506Z",
+  "updated": "2026-12-19T16:10:52.847Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-19T11:55:20.267Z"
+      "lastFetched": "2026-12-19T16:10:46.523Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-19T11:55:21.149Z"
+      "lastFetched": "2026-12-19T16:10:47.406Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-19T11:55:22.031Z"
+      "lastFetched": "2026-12-19T16:10:48.294Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-19T11:55:22.912Z"
+      "lastFetched": "2026-12-19T16:10:49.191Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-19T11:55:23.807Z"
+      "lastFetched": "2026-12-19T16:10:50.104Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-19T11:55:24.739Z"
+      "lastFetched": "2026-12-19T16:10:51.046Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-19T11:55:25.697Z"
+      "lastFetched": "2026-12-19T16:10:52.041Z"
     }
   ],
   "entries": [
@@ -52,6 +52,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
       "logged": "2026-12-19T11:18:15.000Z",
       "runtime": 152
+    },
+    {
+      "id": "letterboxd-review-1639440073",
+      "user": "skinklevro",
+      "date": "2026-12-19",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": false,
+      "rating": 3,
+      "link": "https://letterboxd.com/skinklevro/film/dune-part-three/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-19T16:00:34.000Z",
+      "runtime": 151
     },
     {
       "id": "letterboxd-review-1637061390",
@@ -1057,21 +1072,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/4/2/8/6/974286-supergirl-2026-0-600-0-900-crop.jpg?v=e85ddf39db",
       "logged": "2026-10-13T01:06:41.000Z",
       "runtime": 108
-    },
-    {
-      "id": "letterboxd-review-1532400722",
-      "user": "skinklevro",
-      "date": "2026-10-10",
-      "title": "9",
-      "year": 2009,
-      "slug": "9",
-      "tmdb": "12244",
-      "rewatch": false,
-      "rating": 3,
-      "link": "https://letterboxd.com/skinklevro/film/9/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/6/6/7/44667-9-0-600-0-900-crop.jpg?v=b33dd485d4",
-      "logged": "2026-10-11T01:39:06.000Z",
-      "runtime": 79
     },
     {
       "id": "letterboxd-review-1532701534",
