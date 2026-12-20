@@ -1,43 +1,88 @@
 {
-  "updated": "2026-12-20T20:38:49.520Z",
+  "updated": "2026-12-20T23:49:18.833Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-20T20:38:43.010Z"
+      "lastFetched": "2026-12-20T23:49:12.226Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-20T20:38:43.873Z"
+      "lastFetched": "2026-12-20T23:49:13.074Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-20T20:38:44.745Z"
+      "lastFetched": "2026-12-20T23:49:13.916Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-20T20:38:45.734Z"
+      "lastFetched": "2026-12-20T23:49:14.765Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-20T20:38:46.620Z"
+      "lastFetched": "2026-12-20T23:49:15.631Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-20T20:38:47.552Z"
+      "lastFetched": "2026-12-20T23:49:16.522Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-20T20:38:48.713Z"
+      "lastFetched": "2026-12-20T23:49:17.453Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1642596526",
+      "user": "kylie_sak",
+      "date": "2026-12-20",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": true,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/kylie_sak/film/avengers-doomsday/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-20T22:12:33.000Z",
+      "runtime": 152
+    },
+    {
+      "id": "letterboxd-review-1642702200",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-20",
+      "title": "Spotlight",
+      "year": 2015,
+      "slug": "spotlight",
+      "tmdb": "314365",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/spotlight/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/k6/pu/xx/cp/ngKxbvsn9Si5TYVJfi1EGAGwThU-0-600-0-900-crop.jpg?v=1b96c75210",
+      "logged": "2026-12-20T22:51:25.000Z",
+      "runtime": 129
+    },
+    {
+      "id": "letterboxd-review-1642594095",
+      "user": "scottsak",
+      "date": "2026-12-20",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "slug": "avengers-doomsday",
+      "tmdb": "1003596",
+      "rewatch": true,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/scottsak/film/avengers-doomsday/2/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+      "logged": "2026-12-20T22:11:39.000Z",
+      "runtime": 152
+    },
     {
       "id": "letterboxd-review-1642022902",
       "user": "tupapi_",
@@ -669,21 +714,6 @@
       "runtime": 109
     },
     {
-      "id": "letterboxd-review-1616730552",
-      "user": "kylie_sak",
-      "date": "2026-12-04",
-      "title": "You, Me & Tuscany",
-      "year": 2026,
-      "slug": "you-me-tuscany",
-      "tmdb": "1455079",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/kylie_sak/film/you-me-tuscany/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/2/2/7/6/1332276-you-me-tuscany-0-600-0-900-crop.jpg?v=37c2adcef0",
-      "logged": "2026-12-05T18:32:27.000Z",
-      "runtime": 105
-    },
-    {
       "id": "letterboxd-review-1615962536",
       "user": "mr_n00dl3s",
       "date": "2026-12-04",
@@ -712,21 +742,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-600-0-900-crop.jpg?v=a6a9003b74",
       "logged": "2026-12-05T05:56:49.000Z",
       "runtime": 105
-    },
-    {
-      "id": "letterboxd-review-1613465679",
-      "user": "mr_n00dl3s",
-      "date": "2026-12-02",
-      "title": "The Witch",
-      "year": 2015,
-      "slug": "the-witch-2015",
-      "tmdb": "310131",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/mr_n00dl3s/film/the-witch-2015/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/y2/i8/9s/h1/tNr2KYytArZNSh0K8PUcHU3JnX4-0-600-0-900-crop.jpg?v=45f739a242",
-      "logged": "2026-12-03T05:53:45.000Z",
-      "runtime": 92
     },
     {
       "id": "letterboxd-review-1613526284",
@@ -862,21 +877,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/9/6/9/494969-shang-chi-and-the-legend-of-the-ten-rings-0-600-0-900-crop.jpg?v=49ce6b6893",
       "logged": "2026-11-30T00:34:20.000Z",
       "runtime": 132
-    },
-    {
-      "id": "letterboxd-review-1609026027",
-      "user": "scottsak",
-      "date": "2026-11-29",
-      "title": "The A-Team",
-      "year": 2010,
-      "slug": "the-a-team",
-      "tmdb": "34544",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/scottsak/film/the-a-team/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/20/0p/fd/1u/eMwotYpkcE42lGlaoCpPFaolvst-0-600-0-900-crop.jpg?v=4f72faeb74",
-      "logged": "2026-11-29T23:25:49.000Z",
-      "runtime": 117
     },
     {
       "id": "letterboxd-review-1609599323",
