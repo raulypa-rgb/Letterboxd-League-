@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-19T19:47:32.697Z",
+  "updated": "2026-12-20T06:39:14.532Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-19T19:47:26.429Z"
+      "lastFetched": "2026-12-20T06:39:07.714Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-19T19:47:27.303Z"
+      "lastFetched": "2026-12-20T06:39:08.602Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-19T19:47:28.183Z"
+      "lastFetched": "2026-12-20T06:39:09.502Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-19T19:47:29.051Z"
+      "lastFetched": "2026-12-20T06:39:10.386Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-19T19:47:29.937Z"
+      "lastFetched": "2026-12-20T06:39:11.279Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-19T19:47:30.904Z"
+      "lastFetched": "2026-12-20T06:39:12.206Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-19T19:47:31.891Z"
+      "lastFetched": "2026-12-20T06:39:13.139Z"
     }
   ],
   "entries": [
@@ -52,6 +52,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
       "logged": "2026-12-19T11:18:15.000Z",
       "runtime": 152
+    },
+    {
+      "id": "letterboxd-review-1641021075",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-19",
+      "title": "Scarface",
+      "year": 1983,
+      "slug": "scarface-1983",
+      "tmdb": "111",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/scarface-1983/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/3/9/51939-scarface-0-600-0-900-crop.jpg?v=e64e66a6b8",
+      "logged": "2026-12-20T05:38:00.000Z",
+      "runtime": 170
     },
     {
       "id": "letterboxd-review-1639706488",
@@ -82,6 +97,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
       "logged": "2026-12-19T16:00:34.000Z",
       "runtime": 151
+    },
+    {
+      "id": "letterboxd-review-1641046116",
+      "user": "skinklevro",
+      "date": "2026-12-19",
+      "title": "Eternity",
+      "year": 2025,
+      "slug": "eternity-2025-1",
+      "tmdb": "1259102",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/skinklevro/film/eternity-2025-1/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/3/3/9/0/1143390-eternity-2025-1-0-600-0-900-crop.jpg?v=adc98f0553",
+      "logged": "2026-12-20T05:56:29.000Z",
+      "runtime": 114
     },
     {
       "id": "letterboxd-review-1639841897",
@@ -804,21 +834,6 @@
       "runtime": 141
     },
     {
-      "id": "letterboxd-review-1609287393",
-      "user": "mr_n00dl3s",
-      "date": "2026-11-29",
-      "title": "The Place Beyond the Pines",
-      "year": 2012,
-      "slug": "the-place-beyond-the-pines",
-      "tmdb": "97367",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/mr_n00dl3s/film/the-place-beyond-the-pines/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/0/0/80200-the-place-beyond-the-pines-0-600-0-900-crop.jpg?v=e30d64f591",
-      "logged": "2026-11-30T02:28:02.000Z",
-      "runtime": 140
-    },
-    {
       "id": "letterboxd-review-1609131189",
       "user": "raulypa",
       "date": "2026-11-29",
@@ -1072,21 +1087,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/4/2/8/6/974286-supergirl-2026-0-600-0-900-crop.jpg?v=e85ddf39db",
       "logged": "2026-10-13T01:06:41.000Z",
       "runtime": 108
-    },
-    {
-      "id": "letterboxd-review-1532701534",
-      "user": "skinklevro",
-      "date": "2026-10-10",
-      "title": "A Few Good Men",
-      "year": 1992,
-      "slug": "a-few-good-men",
-      "tmdb": "881",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/skinklevro/film/a-few-good-men/",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/dw/l7/qy/bb/WgWLwk55YaXFZdlMnPJTKlxGcz-0-600-0-900-crop.jpg?v=60ddf4aa47",
-      "logged": "2026-10-11T05:28:30.000Z",
-      "runtime": 138
     },
     {
       "id": "letterboxd-review-1401498791",
