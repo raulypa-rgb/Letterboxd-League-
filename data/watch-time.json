@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-22T01:40:58.172Z",
+  "updated": "2026-12-23T06:37:24.774Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-22T01:40:52.104Z"
+      "lastFetched": "2026-12-23T06:37:18.579Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-22T01:40:52.963Z"
+      "lastFetched": "2026-12-23T06:37:19.457Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-22T01:40:53.813Z"
+      "lastFetched": "2026-12-23T06:37:20.334Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-22T01:40:54.687Z"
+      "lastFetched": "2026-12-23T06:37:21.210Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-22T01:40:55.545Z"
+      "lastFetched": "2026-12-23T06:37:22.098Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-22T01:40:56.446Z"
+      "lastFetched": "2026-12-23T06:37:23.028Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-22T01:40:57.364Z"
+      "lastFetched": "2026-12-23T06:37:23.968Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1648017012",
+      "user": "raulypa",
+      "date": "2026-12-22",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/raulypa/film/dune-part-three/2/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-23T06:32:40.000Z",
+      "runtime": 151
+    },
     {
       "id": "letterboxd-review-1643986322",
       "user": "kylie_sak",
@@ -922,21 +937,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/6/6/1/3/386613-masters-of-the-universe-2026-0-600-0-900-crop.jpg?v=8340b3dfbe",
       "logged": "2026-12-01T07:27:20.000Z",
       "runtime": 141
-    },
-    {
-      "id": "letterboxd-review-1609131189",
-      "user": "raulypa",
-      "date": "2026-11-29",
-      "title": "Shang-Chi and the Legend of the Ten Rings",
-      "year": 2021,
-      "slug": "shang-chi-and-the-legend-of-the-ten-rings",
-      "tmdb": "566525",
-      "rewatch": true,
-      "rating": 4,
-      "link": "https://letterboxd.com/raulypa/film/shang-chi-and-the-legend-of-the-ten-rings/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/4/9/6/9/494969-shang-chi-and-the-legend-of-the-ten-rings-0-600-0-900-crop.jpg?v=49ce6b6893",
-      "logged": "2026-11-30T00:34:20.000Z",
-      "runtime": 132
     },
     {
       "id": "letterboxd-review-1610642754",
