@@ -1,43 +1,88 @@
 {
-  "updated": "2026-12-24T11:28:46.822Z",
+  "updated": "2026-12-26T07:48:20.851Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-24T11:28:40.577Z"
+      "lastFetched": "2026-12-26T07:48:13.312Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-24T11:28:41.459Z"
+      "lastFetched": "2026-12-26T07:48:14.172Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-24T11:28:42.342Z"
+      "lastFetched": "2026-12-26T07:48:15.031Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-24T11:28:43.224Z"
+      "lastFetched": "2026-12-26T07:48:15.892Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-24T11:28:44.121Z"
+      "lastFetched": "2026-12-26T07:48:16.766Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-24T11:28:45.063Z"
+      "lastFetched": "2026-12-26T07:48:17.670Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-24T11:28:46.017Z"
+      "lastFetched": "2026-12-26T07:48:18.596Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1655207229",
+      "user": "da_rayray",
+      "date": "2026-12-25",
+      "title": "Artificial",
+      "year": 2026,
+      "slug": "artificial-2026",
+      "tmdb": "1492198",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/da_rayray/film/artificial-2026/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/6/8/6/7/2/1368672-artificial-2026-0-600-0-900-crop.jpg?v=dcf7eb1991",
+      "logged": "2026-12-26T05:01:12.000Z",
+      "runtime": 141
+    },
+    {
+      "id": "letterboxd-review-1655194688",
+      "user": "raulypa",
+      "date": "2026-12-25",
+      "title": "Gifted",
+      "year": 2017,
+      "slug": "gifted-2017",
+      "tmdb": "400928",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/raulypa/film/gifted-2017/2/",
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/qr/og/nn/p2/2l1rACWEktbcxKGMPqvP5d905qC-0-600-0-900-crop.jpg?v=34855f96a1",
+      "logged": "2026-12-26T04:54:44.000Z",
+      "runtime": 101
+    },
+    {
+      "id": "letterboxd-review-1655397687",
+      "user": "scottsak",
+      "date": "2026-12-25",
+      "title": "Mr. Irrelevant",
+      "year": 2026,
+      "slug": "mr-irrelevant",
+      "tmdb": "1372443",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/scottsak/film/mr-irrelevant/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/5/9/2/4/9/1259249-mr-irrelevant-0-600-0-900-crop.jpg?v=0498c43d40",
+      "logged": "2026-12-26T06:53:32.000Z",
+      "runtime": 125
+    },
     {
       "id": "letterboxd-review-1648850157",
       "user": "kylie_sak",
@@ -864,21 +909,6 @@
       "runtime": 105
     },
     {
-      "id": "letterboxd-review-1613526284",
-      "user": "raulypa",
-      "date": "2026-12-02",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "slug": "the-hunger-games-sunrise-on-the-reaping",
-      "tmdb": "1300968",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/raulypa/film/the-hunger-games-sunrise-on-the-reaping/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
-      "logged": "2026-12-03T07:23:12.000Z",
-      "runtime": 159
-    },
-    {
       "id": "letterboxd-review-1613467156",
       "user": "scottsak",
       "date": "2026-12-02",
@@ -922,21 +952,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/8/7/9/8/6/187986-ex-machina-0-600-0-900-crop.jpg?v=2b4212d498",
       "logged": "2026-12-01T02:54:19.000Z",
       "runtime": 108
-    },
-    {
-      "id": "letterboxd-review-1610958584",
-      "user": "scottsak",
-      "date": "2026-11-30",
-      "title": "Rear Window",
-      "year": 1954,
-      "slug": "rear-window",
-      "tmdb": "567",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/scottsak/film/rear-window/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/5/2/51552-rear-window-0-600-0-900-crop.jpg?v=7139bf4d08",
-      "logged": "2026-12-01T07:18:06.000Z",
-      "runtime": 113
     },
     {
       "id": "letterboxd-review-1610963976",
@@ -1042,21 +1057,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/0/6/845706-godzilla-minus-one-0-600-0-900-crop.jpg?v=77a601d6de",
       "logged": "2026-11-03T08:47:21.000Z",
       "runtime": 125
-    },
-    {
-      "id": "letterboxd-review-1566455230",
-      "user": "da_rayray",
-      "date": "2026-10-31",
-      "title": "No Other Choice",
-      "year": 2025,
-      "slug": "no-other-choice-2025",
-      "tmdb": "639988",
-      "rewatch": false,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/da_rayray/film/no-other-choice-2025/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/5/6/5/9/5/2/565952-no-other-choice-2025-0-600-0-900-crop.jpg?v=87ef42b9f5",
-      "logged": "2026-11-01T01:41:52.000Z",
-      "runtime": 139
     },
     {
       "id": "letterboxd-review-1551705376",
