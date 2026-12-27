@@ -41,4 +41,4 @@ Watch time for a month is the sum of runtimes of the films a member logged in th
 3. Optional: add a `TMDB_API_KEY` repository secret for faster, more reliable runtimes. Without it, runtimes are read from each film's Letterboxd page.
 4. Turn on GitHub Pages and open `watch-time.html`. Use **Show demo data** to preview the page before any viewings are logged.
 
-Letterboxd's RSS feed only holds each member's latest ~50 entries, so tracking starts from the first run. After that, every viewing the Action has seen is kept. To run it locally: `node scripts/fetch-watch-time.mjs` (Node 20+).
+Letterboxd's RSS feed only holds each member's latest entries (about 10), so tracking starts from the first run. After that, every viewing the Action has seen is kept. To run it locally: `node scripts/fetch-watch-time.mjs` (Node 20+).
