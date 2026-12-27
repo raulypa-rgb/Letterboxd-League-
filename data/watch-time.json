@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-27T14:52:11.084Z",
+  "updated": "2026-12-27T22:52:02.048Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-27T14:52:04.475Z"
+      "lastFetched": "2026-12-27T22:51:55.708Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-27T14:52:05.322Z"
+      "lastFetched": "2026-12-27T22:51:56.585Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-27T14:52:06.172Z"
+      "lastFetched": "2026-12-27T22:51:57.460Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-27T14:52:07.021Z"
+      "lastFetched": "2026-12-27T22:51:58.351Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-27T14:52:07.906Z"
+      "lastFetched": "2026-12-27T22:51:59.254Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-27T14:52:08.816Z"
+      "lastFetched": "2026-12-27T22:52:00.247Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-27T14:52:09.756Z"
+      "lastFetched": "2026-12-27T22:52:01.242Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1659633444",
+      "user": "da_rayray",
+      "date": "2026-12-27",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "slug": "dune-part-three",
+      "tmdb": "1170608",
+      "rewatch": true,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/da_rayray/film/dune-part-three/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "logged": "2026-12-27T21:52:42.000Z",
+      "runtime": 151
+    },
     {
       "id": "letterboxd-review-1658341710",
       "user": "kylie_sak",
@@ -1042,21 +1057,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74",
       "logged": "2026-11-13T06:19:23.000Z",
       "runtime": 175
-    },
-    {
-      "id": "letterboxd-review-1571682362",
-      "user": "da_rayray",
-      "date": "2026-11-03",
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "slug": "godzilla-minus-zero",
-      "tmdb": "1381071",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/da_rayray/film/godzilla-minus-zero/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
-      "logged": "2026-11-04T10:04:18.000Z",
-      "runtime": 135
     },
     {
       "id": "letterboxd-review-1551705376",
