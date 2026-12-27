@@ -2,7 +2,7 @@
 // Pulls each member's recent Letterboxd diary from their public RSS feed, looks up
 // film runtimes, and merges the viewings into data/watch-time.json.
 //
-// Letterboxd's feed only carries a member's latest ~50 activity items, so this is meant
+// Letterboxd's feed only carries a member's latest few diary entries (10 as of December 2026, ~50 before), so this is meant
 // to run on a schedule (see .github/workflows/watch-time.yml). Viewings already saved are
 // kept, so history builds up from the first run onward.
 //
@@ -20,7 +20,6 @@ const MEMBERS_FILE = path.join(ROOT, 'data/members.json');
 const DATA_FILE = path.join(ROOT, 'data/watch-time.json');
 const RUNTIME_FILE = path.join(ROOT, 'data/runtimes.json');
 const TMDB_KEY = process.env.TMDB_API_KEY || '';
-const FEED_SIZE = 50;
 const UA = 'Mozilla/5.0 (compatible; LetterboxdLeague/1.0; +https://github.com/raulypa-rgb/Letterboxd-League-)';
 
 const readJson = async (file, fallback) => {
@@ -124,11 +123,12 @@ async function main() {
       if (!m.name && feed.name) row.name = feed.name;
       for (const e of feed.entries) byId.set(e.id, { ...byId.get(e.id), ...e });
       // A saved entry missing from a feed window that should include it was deleted on Letterboxd.
-      // The feed holds the latest ~50 items; with fewer than that it holds the whole diary.
+      // The feed only reaches back to its oldest entry, and its length can change, so anything
+      // logged at or before that point is kept: its absence says nothing about deletion.
       const seen = new Set(feed.entries.map(e => e.id));
-      const since = feed.items >= FEED_SIZE ? feed.entries.map(e => e.logged).filter(Boolean).sort()[0] : '';
+      const since = feed.entries.map(e => e.logged).filter(Boolean).sort()[0];
       for (const [id, e] of byId) {
-        if (e.user !== username || seen.has(id) || !e.logged || since === undefined || e.logged < since) continue;
+        if (e.user !== username || seen.has(id) || !e.logged || !since || e.logged <= since) continue;
         byId.delete(id);
         console.log(`${username}: removed deleted entry ${e.title} (${e.date})`);
       }
