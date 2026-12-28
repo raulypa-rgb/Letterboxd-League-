@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-28T10:03:11.147Z",
+  "updated": "2026-12-28T20:43:17.992Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-28T10:03:04.398Z"
+      "lastFetched": "2026-12-28T20:43:10.826Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-28T10:03:05.286Z"
+      "lastFetched": "2026-12-28T20:43:11.720Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-28T10:03:06.170Z"
+      "lastFetched": "2026-12-28T20:43:12.614Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-28T10:03:07.064Z"
+      "lastFetched": "2026-12-28T20:43:13.503Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-28T10:03:07.959Z"
+      "lastFetched": "2026-12-28T20:43:14.441Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-28T10:03:08.889Z"
+      "lastFetched": "2026-12-28T20:43:15.391Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-28T10:03:09.856Z"
+      "lastFetched": "2026-12-28T20:43:16.387Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1661624983",
+      "user": "raulypa",
+      "date": "2026-12-28",
+      "title": "Barbie",
+      "year": 2023,
+      "slug": "barbie",
+      "tmdb": "346698",
+      "rewatch": false,
+      "rating": 5,
+      "link": "https://letterboxd.com/raulypa/film/barbie/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/7/7/0/6/4/277064-barbie-0-600-0-900-crop.jpg?v=1b83dc7a71",
+      "logged": "2026-12-28T16:49:14.000Z",
+      "runtime": 114
+    },
     {
       "id": "letterboxd-review-1659633444",
       "user": "da_rayray",
@@ -97,6 +112,21 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/6/2/9/1/466291-tick-tick-boom--0-600-0-900-crop.jpg?v=37cdb94d8e",
       "logged": "2026-12-28T03:55:13.000Z",
       "runtime": 120
+    },
+    {
+      "id": "letterboxd-review-1661064285",
+      "user": "scottsak",
+      "date": "2026-12-27",
+      "title": "The Heat",
+      "year": 2013,
+      "slug": "the-heat",
+      "tmdb": "136795",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/scottsak/film/the-heat/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/9/9/8/104998-the-heat-0-600-0-900-crop.jpg?v=a97f42f92c",
+      "logged": "2026-12-28T10:13:33.000Z",
+      "runtime": 117
     },
     {
       "id": "letterboxd-review-1659827899",
@@ -849,21 +879,6 @@
       "runtime": 122
     },
     {
-      "id": "letterboxd-review-1622004805",
-      "user": "raulypa",
-      "date": "2026-12-08",
-      "title": "Thunderbolts*",
-      "year": 2025,
-      "slug": "thunderbolts",
-      "tmdb": "986056",
-      "rewatch": true,
-      "rating": 3.5,
-      "link": "https://letterboxd.com/raulypa/film/thunderbolts/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
-      "logged": "2026-12-08T23:50:42.000Z",
-      "runtime": 127
-    },
-    {
       "id": "letterboxd-review-1619124165",
       "user": "da_rayray",
       "date": "2026-12-06",
@@ -952,21 +967,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/4/1/7/3/7/1341737-forgotten-island-2026-0-600-0-900-crop.jpg?v=a0d4d1bb5e",
       "logged": "2026-12-05T08:18:35.000Z",
       "runtime": 109
-    },
-    {
-      "id": "letterboxd-review-1613467156",
-      "user": "scottsak",
-      "date": "2026-12-02",
-      "title": "Club Kid",
-      "year": 2026,
-      "slug": "club-kid",
-      "tmdb": "1585239",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/scottsak/film/club-kid/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d",
-      "logged": "2026-12-03T05:55:51.000Z",
-      "runtime": 122
     },
     {
       "id": "letterboxd-review-1613372212",
