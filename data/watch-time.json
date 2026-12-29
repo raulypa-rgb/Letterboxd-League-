@@ -1,43 +1,58 @@
 {
-  "updated": "2026-12-29T10:55:47.210Z",
+  "updated": "2026-12-29T23:47:55.135Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2026-12-29T10:55:40.030Z"
+      "lastFetched": "2026-12-29T23:47:49.075Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2026-12-29T10:55:40.876Z"
+      "lastFetched": "2026-12-29T23:47:49.921Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2026-12-29T10:55:41.721Z"
+      "lastFetched": "2026-12-29T23:47:50.764Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2026-12-29T10:55:42.574Z"
+      "lastFetched": "2026-12-29T23:47:51.610Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2026-12-29T10:55:43.438Z"
+      "lastFetched": "2026-12-29T23:47:52.471Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2026-12-29T10:55:44.345Z"
+      "lastFetched": "2026-12-29T23:47:53.385Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2026-12-29T10:55:45.284Z"
+      "lastFetched": "2026-12-29T23:47:54.328Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1664985424",
+      "user": "tupapi_",
+      "date": "2026-12-29",
+      "title": "Heretic",
+      "year": 2024,
+      "slug": "heretic-2024",
+      "tmdb": "1138194",
+      "rewatch": false,
+      "rating": 4,
+      "link": "https://letterboxd.com/tupapi_/film/heretic-2024/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/2/5/3/3/1/1025331-heretic-2024-0-600-0-900-crop.jpg?v=c79c5c8121",
+      "logged": "2026-12-29T22:24:13.000Z",
+      "runtime": 111
+    },
     {
       "id": "letterboxd-review-1663172716",
       "user": "da_rayray",
@@ -1012,21 +1027,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/8/8/3/48883-the-polar-express-0-600-0-900-crop.jpg?v=3f712d66a6",
       "logged": "2026-12-03T04:08:38.000Z",
       "runtime": 100
-    },
-    {
-      "id": "letterboxd-review-1610963976",
-      "user": "tupapi_",
-      "date": "2026-11-30",
-      "title": "Masters of the Universe",
-      "year": 2026,
-      "slug": "masters-of-the-universe-2026",
-      "tmdb": "454639",
-      "rewatch": false,
-      "rating": 3,
-      "link": "https://letterboxd.com/tupapi_/film/masters-of-the-universe-2026/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/8/6/6/1/3/386613-masters-of-the-universe-2026-0-600-0-900-crop.jpg?v=8340b3dfbe",
-      "logged": "2026-12-01T07:27:20.000Z",
-      "runtime": 141
     },
     {
       "id": "letterboxd-review-1606439782",
