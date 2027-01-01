@@ -1,43 +1,58 @@
 {
-  "updated": "2027-01-01T00:06:34.298Z",
+  "updated": "2027-01-01T06:36:23.902Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2027-01-01T00:06:28.079Z"
+      "lastFetched": "2027-01-01T06:36:17.429Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2027-01-01T00:06:28.957Z"
+      "lastFetched": "2027-01-01T06:36:18.275Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2027-01-01T00:06:29.833Z"
+      "lastFetched": "2027-01-01T06:36:19.120Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2027-01-01T00:06:30.722Z"
+      "lastFetched": "2027-01-01T06:36:19.974Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2027-01-01T00:06:31.614Z"
+      "lastFetched": "2027-01-01T06:36:20.830Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2027-01-01T00:06:32.540Z"
+      "lastFetched": "2027-01-01T06:36:21.729Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2027-01-01T00:06:33.492Z"
+      "lastFetched": "2027-01-01T06:36:22.647Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1670514900",
+      "user": "mr_n00dl3s",
+      "date": "2026-12-31",
+      "title": "Chronovisor",
+      "year": 2026,
+      "slug": "chronovisor",
+      "tmdb": "1599181",
+      "rewatch": false,
+      "rating": 3.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/chronovisor/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/4/6/7/7/8/4/1467784-chronovisor-0-600-0-900-crop.jpg?v=50c00b9581",
+      "logged": "2027-01-01T03:26:27.000Z",
+      "runtime": 100
+    },
     {
       "id": "letterboxd-review-1669552350",
       "user": "raulypa",
@@ -892,21 +907,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/6/4/2/2/46422-a-walk-to-remember-0-600-0-900-crop.jpg?v=f2d95ce967",
       "logged": "2026-12-14T13:07:22.000Z",
       "runtime": 102
-    },
-    {
-      "id": "letterboxd-review-1629921656",
-      "user": "mr_n00dl3s",
-      "date": "2026-12-13",
-      "title": "Godzilla Minus Zero",
-      "year": 2026,
-      "slug": "godzilla-minus-zero",
-      "tmdb": "1381071",
-      "rewatch": true,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/mr_n00dl3s/film/godzilla-minus-zero/3/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/6/8/4/1266684-godzilla-minus-zero-0-600-0-900-crop.jpg?v=38989be61d",
-      "logged": "2026-12-14T05:41:59.000Z",
-      "runtime": 135
     },
     {
       "id": "letterboxd-watch-1643037784",
