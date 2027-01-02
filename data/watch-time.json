@@ -1,43 +1,88 @@
 {
-  "updated": "2027-01-01T15:19:12.855Z",
+  "updated": "2027-01-02T09:05:00.023Z",
   "members": [
     {
       "username": "raulypa",
       "name": "raulypa",
-      "lastFetched": "2027-01-01T15:19:06.223Z"
+      "lastFetched": "2027-01-02T09:04:52.590Z"
     },
     {
       "username": "da_rayray",
       "name": "da_rayray",
-      "lastFetched": "2027-01-01T15:19:07.082Z"
+      "lastFetched": "2027-01-02T09:04:53.464Z"
     },
     {
       "username": "tupapi_",
       "name": "tupapi_",
-      "lastFetched": "2027-01-01T15:19:07.942Z"
+      "lastFetched": "2027-01-02T09:04:54.340Z"
     },
     {
       "username": "kylie_sak",
       "name": "ky",
-      "lastFetched": "2027-01-01T15:19:08.804Z"
+      "lastFetched": "2027-01-02T09:04:55.217Z"
     },
     {
       "username": "skinklevro",
       "name": "skinklevro",
-      "lastFetched": "2027-01-01T15:19:09.680Z"
+      "lastFetched": "2027-01-02T09:04:56.107Z"
     },
     {
       "username": "scottsak",
       "name": "scottsak",
-      "lastFetched": "2027-01-01T15:19:10.607Z"
+      "lastFetched": "2027-01-02T09:04:57.030Z"
     },
     {
       "username": "mr_n00dl3s",
       "name": "mr_n00dl3s",
-      "lastFetched": "2027-01-01T15:19:11.533Z"
+      "lastFetched": "2027-01-02T09:04:57.983Z"
     }
   ],
   "entries": [
+    {
+      "id": "letterboxd-review-1673859487",
+      "user": "kylie_sak",
+      "date": "2027-01-01",
+      "title": "Jumanji: Open World",
+      "year": 2026,
+      "slug": "jumanji-open-world",
+      "tmdb": "1260649",
+      "rewatch": false,
+      "rating": 3,
+      "link": "https://letterboxd.com/kylie_sak/film/jumanji-open-world/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/2/0/5/1145205-jumanji-open-world-0-600-0-900-crop.jpg?v=af212eb3b5",
+      "logged": "2027-01-02T06:33:35.000Z",
+      "runtime": 121
+    },
+    {
+      "id": "letterboxd-review-1673803570",
+      "user": "mr_n00dl3s",
+      "date": "2027-01-01",
+      "title": "The Debut",
+      "year": 2026,
+      "slug": "the-debut-2026",
+      "tmdb": "1391239",
+      "rewatch": false,
+      "rating": 4.5,
+      "link": "https://letterboxd.com/mr_n00dl3s/film/the-debut-2026/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+      "logged": "2027-01-02T06:05:02.000Z",
+      "runtime": 105
+    },
+    {
+      "id": "letterboxd-review-1673352280",
+      "user": "raulypa",
+      "date": "2027-01-01",
+      "title": "In the Heights",
+      "year": 2021,
+      "slug": "in-the-heights",
+      "tmdb": "467909",
+      "rewatch": true,
+      "rating": 4,
+      "link": "https://letterboxd.com/raulypa/film/in-the-heights/1/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/9/9/5/0/0/399500-in-the-heights-0-600-0-900-crop.jpg?v=f626d78385",
+      "logged": "2027-01-02T03:01:59.000Z",
+      "runtime": 143
+    },
     {
       "id": "letterboxd-review-1670816153",
       "user": "kylie_sak",
@@ -729,21 +774,6 @@
       "runtime": 170
     },
     {
-      "id": "letterboxd-review-1639706488",
-      "user": "raulypa",
-      "date": "2026-12-19",
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "slug": "dune-part-three",
-      "tmdb": "1170608",
-      "rewatch": true,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/raulypa/film/dune-part-three/1/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
-      "logged": "2026-12-19T18:33:28.000Z",
-      "runtime": 151
-    },
-    {
       "id": "letterboxd-review-1639440073",
       "user": "skinklevro",
       "date": "2026-12-19",
@@ -787,21 +817,6 @@
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
       "logged": "2026-12-19T19:41:03.000Z",
       "runtime": 151
-    },
-    {
-      "id": "letterboxd-review-1637061390",
-      "user": "kylie_sak",
-      "date": "2026-12-18",
-      "title": "Avengers: Doomsday",
-      "year": 2026,
-      "slug": "avengers-doomsday",
-      "tmdb": "1003596",
-      "rewatch": false,
-      "rating": 4,
-      "link": "https://letterboxd.com/kylie_sak/film/avengers-doomsday/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
-      "logged": "2026-12-18T12:08:25.000Z",
-      "runtime": 152
     },
     {
       "id": "letterboxd-review-1636675825",
@@ -892,21 +907,6 @@
       "poster": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
       "logged": "2026-12-16T08:27:56.000Z",
       "runtime": 155
-    },
-    {
-      "id": "letterboxd-review-1633039857",
-      "user": "mr_n00dl3s",
-      "date": "2026-12-15",
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "slug": "dune-part-three",
-      "tmdb": "1170608",
-      "rewatch": false,
-      "rating": 4.5,
-      "link": "https://letterboxd.com/mr_n00dl3s/film/dune-part-three/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
-      "logged": "2026-12-16T05:23:18.000Z",
-      "runtime": 151
     },
     {
       "id": "letterboxd-watch-1643037784",
